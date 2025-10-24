@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eggsville Case - Suspects</title>
+<link rel="stylesheet" href="page2.css">
+</head>
+<body>
+
+<header class="header">Eggsville Murder Suspects</header>
+
+<div class="suspect-wrap">
+  <div class="suspect" onclick="openSuspectPopup('rhyssPopup')">
+    <img src="https://media.discordapp.net/attachments/1428784004852613190/1431149812685733909/Untitled77_20251024131539.png?ex=68fc5da0&is=68fb0c20&hm=77b85734c81564c3f8b4a5b92830223aca47348f14935b791487447116f9c181&=&format=webp&quality=lossless&width=441&height=441" alt="Rhyss" width="120">
+    <div>Rhyss</div>
+    <button class="voteBtn" onclick="voteSuspect(event, 'Rhyss')">Vote</button>
+  </div>
+
+  <div class="suspect" onclick="openSuspectPopup('liaPopup')">
+    <img src="https://media.discordapp.net/attachments/1428784004852613190/1431149812241273056/Untitled77_20251024131516.png?ex=68fc5da0&is=68fb0c20&hm=3b78bfb14fbb9f01743297616e07d4d035e408eb8d0bf0ca349ac53a4465fec0&=&format=webp&quality=lossless&width=441&height=441" alt="Lia" width="120">
+    <div>Lia</div>
+    <button class="voteBtn" onclick="voteSuspect(event, 'Lia')">Vote</button>
+  </div>
+
+  <div class="suspect" onclick="openSuspectPopup('mariaPopup')">
+    <img src="https://media.discordapp.net/attachments/1428784004852613190/1431149811381571584/Untitled77_20251024131505.png?ex=68fc5da0&is=68fb0c20&hm=5c1a6edefe729154ceeb3b7bb03f4d536da2f598ca904c18f1b801e94d12fdfc&=&format=webp&quality=lossless&width=441&height=441" alt="Maria" width="120">
+    <div>Maria</div>
+    <button class="voteBtn" onclick="voteSuspect(event, 'Maria')">Vote</button>
+  </div>
+
+  <div class="suspect" onclick="openSuspectPopup('cyrusPopup')">
+    <img src="https://media.discordapp.net/attachments/1428784004852613190/1431149811830358118/Untitled77_20251024131511.png?ex=68fc5da0&is=68fb0c20&hm=73bc9fb389d55624df0051970c376eb851eb214833934da63e109afa979baca8&=&format=webp&quality=lossless&width=441&height=441" alt="Cyrus" width="120">
+    <div>Cyrus</div>
+    <button class="voteBtn" onclick="voteSuspect(event, 'Cyrus')">Vote</button>
+  </div>
+</div>
+
+<div class="note">Click on the eggson's name to view their info!<br>
+Tip: Wait for a while during item inspection...</div>
+
+<!-- Suspect Popups -->
+<div id="rhyssPopup" class="popup">
+  <button class="close-btn" onclick="closePopup('rhyssPopup')">✖</button>
+  <h3>Rhyss</h3>
+  <p>Age: 23<br>Relationship: Best Friend<br>"I was drinking coffee inside a cafe, waiting for Jhuli to arrive..."</p>
+<div class="objects">
+    <button 
+      data-image="https://media.discordapp.net/attachments/1428784004852613190/1431155067763036180/Untitled77_20251024133652.png?ex=68fc6285&is=68fb1105&hm=cf292576cbc788fabb02b9b21049198ceb17755983a92d5dff82d92256a8bdde&=&format=webp&quality=lossless&width=441&height=441" 
+      onclick="showObject(this)">Wallet</button>
+    <button 
+      data-image="https://media.discordapp.net/attachments/1428784004852613190/1431155068480127010/Untitled77_20251024133840.png?ex=68fc6285&is=68fb1105&hm=d8c8db029a39cb733f1c40f7e9779502eb8d4fa71cf17bce825e8ff25909d989&=&format=webp&quality=lossless&width=441&height=441" 
+      data-chat="Detective Louise: 'I think I'd like to have coffee after this...'" 
+      onclick="showObject(this)">Coffee</button>
+    <button 
+      data-image="https://media.discordapp.net/attachments/1428784004852613190/1431155067335213066/Untitled77_20251024133540.png?ex=68fc6285&is=68fb1105&hm=91ba2fe048011149caab6242125425fb1667b80ce1bd752f8d116d8f608ed996&=&format=webp&quality=lossless&width=441&height=441" 
+      onclick="showObject(this)">Cellphone</button>
+</div>
+
+</div>
+
+<div id="liaPopup" class="popup">
+  <button class="close-btn" onclick="closePopup('liaPopup')">✖</button>
+  <h3>Lia</h3>
+  <p>Age: 22<br>Relationship: Co-worker<br>"I was just working on the documents our manager handed us, I hadn't seen Jhuli since she left the office..."</p>
+  <div class="objects">
+  <button 
+      data-image="https://media.discordapp.net/attachments/1428784004852613190/1431159674312331373/Untitled77_20251024135352.png?ex=68fc66d0&is=68fb1550&hm=186438f7be977936e550842aeb8ae2dc0cc05ac11287fe5399fa5753215b7376&=&format=webp&quality=lossless&width=441&height=441" 
+      onclick="showObject(this)">Documents</button>
+  <button 
+      data-image="https://media.discordapp.net/attachments/1428784004852613190/1431159673414877224/Untitled77_20251024135323.png?ex=68fc66cf&is=68fb154f&hm=b57714709cad5e6279d46e41d970751e871f146583382fd4dc8991fda6d58f7e&=&format=webp&quality=lossless&width=441&height=441" 
+      onclick="showObject(this)">Make-up Pouch</button>
+  <button 
+      data-image="https://media.discordapp.net/attachments/1428784004852613190/1431159673859604560/Untitled77_20251024135345.png?ex=68fc66cf&is=68fb154f&hm=716e3164f25b6aa8b8ca9ca1d521c7d6b9270eabd916d007cad787291ae98bbb&=&format=webp&quality=lossless&width=441&height=441" 
+      onclick="showObject(this)">Glasses</button>
+  </div>
+</div>
+
+<div id="mariaPopup" class="popup">
+  <button class="close-btn" onclick="closePopup('mariaPopup')">✖</button>
+  <h3>Maria</h3>
+  <p>Age: 21<br>Relationship: Sister<br>"I was just at home, writing peacefully... I had last seen Jhuli leaving the house..."</p>
+  <div class="objects">
+     <button 
+      data-image="https://media.discordapp.net/attachments/1428784004852613190/1431163885942997152/Untitled77_20251024141239.png?ex=68fc6abc&is=68fb193c&hm=fc3d9212b703b86918a91ca28f76b3fe4681c1663c16798480bc93b1f03b7f1d&=&format=webp&quality=lossless&width=441&height=441" 
+      onclick="showObject(this)">Pen</button>
+  <button 
+      data-image="https://media.discordapp.net/attachments/1428784004852613190/1431163885481889883/Untitled77_20251024141203.png?ex=68fc6abc&is=68fb193c&hm=dab56129d7b133917a67aa0e7f9896dc57cdf70dadf7af0f1e068273d3351857&=&format=webp&quality=lossless&width=441&height=441" 
+      onclick="showObject(this)">Journal</button>
+  <button 
+      data-image="https://media.discordapp.net/attachments/1428784004852613190/1431163884969918464/Untitled77_20251024140957.png?ex=68fc6abb&is=68fb193b&hm=2e0037ab321a5caf96edec51a2efe8d88fc11948da2e3339ca51a71f49e20d50&=&format=webp&quality=lossless&width=441&height=441" 
+      onclick="showObject(this)">Handkerchief</button>
+  </div>
+</div>
+
+<div id="cyrusPopup" class="popup">
+  <button class="close-btn" onclick="closePopup('cyrusPopup')">✖</button>
+  <h3>Cyrus</h3>
+  <p>Age: 22<br>Relationship: Ex<br>"I didn't even know what happened. I was just skating around town till I got dragged here..."</p>
+  <div class="objects">
+     <button 
+      data-image="https://media.discordapp.net/attachments/1428784004852613190/1431166262792159344/Untitled77_20251024141823.png?ex=68fc6cf2&is=68fb1b72&hm=8be32a41b1196c02ad46a017286f211492806fbed86047bfb6ef41452b4e2038&=&format=webp&quality=lossless&width=441&height=441" 
+      onclick="showObject(this)">Locket</button>
+  <button 
+      data-image="https://media.discordapp.net/attachments/1428784004852613190/1431166263467704402/Untitled77_20251024142054.png?ex=68fc6cf2&is=68fb1b72&hm=f975c86927d96d2fbe31a68a999e44ebb34c6b9b2d022f14b5232ca4933d146e&=&format=webp&quality=lossless&width=441&height=441" 
+      onclick="showObject(this)">Bagpack</button>
+  <button 
+      data-image="https://media.discordapp.net/attachments/1428784004852613190/1431166264147181679/Untitled77_20251024142330.png?ex=68fc6cf3&is=68fb1b73&hm=b4ae4c9111bd8e14f8942e89c62351d7cf039412ea7498b2c340a3647963d565&=&format=webp&quality=lossless&width=441&height=441" 
+      onclick="showObject(this)">Skateboard</button>
+  </div>
+</div>
+
+<!-- Object Zoom Popup -->
+<div id="objectPopup" class="popup">
+  <button class="close-btn" onclick="closePopup('objectPopup')">✖</button>
+  <img id="objectImage" src="" alt="Object" width="200">
+  <div id="objectChat" class="chatBox"></div>
+</div>
+
+<!-- Voting Feedback Popup -->
+<div id="voteFeedback" class="popup">
+  <h3 id="voteMessage"></h3>
+</div>
+
+<script src="page2.js"></script>
+</body>
+</html>

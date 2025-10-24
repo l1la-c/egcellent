@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Case File: Egg Investigation</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Caveat&family=Special+Elite&display=swap" rel="stylesheet">
+
+  <!-- Link to separated CSS file -->
+  <link rel="stylesheet" href="page1.css">
+</head>
+<body>
+
+  <header>Detective Louise — Egg Case Files</header>
+  <div class="subheader">Open the folders to review your case evidence.</div>
+
+  <section class="board" aria-label="case-board">
+    <article class="folder">
+      <div class="tab">Folder 01</div>
+      <h3>Ob-shell-vation</h3>
+      <p>This folder contains your recorded observations of the egg crime scene — shell color, size, and what’s found inside when cracked.</p>
+      <button class="open-btn" onclick="openPopup('observation')">Open File</button>
+    </article>
+
+    <article class="folder">
+      <div class="tab">Folder 02</div>
+      <h3>Egg-terrogation</h3>
+      <p>This folder includes your answers from questioning the suspect — what we know about eggs as food, dishes, and their role in nutrition.</p>
+      <button class="open-btn" onclick="openPopup('interrogation')">Open File</button>
+    </article>
+
+    <article class="folder">
+      <div class="tab">Folder 03</div>
+      <h3>Shell-ustration</h3>
+      <p>This folder contains a visual diagram of the victim — a labeled sketch of the shell, egg white, and yolk for evidence reference.</p>
+      <button class="open-btn" onclick="openPopup('illustration')">Open File</button>
+    </article>
+  </section>
+
+  <!-- Sticky Note Popups -->
+  <div id="observation" class="popup" role="dialog" aria-hidden="true">
+    <button class="close-btn" onclick="closePopup('observation')" aria-label="Close popup">✖</button>
+    <h2>📝 Evidence Log</h2>
+    <p>Color: White, thick shell.<br>Size: Medium, slightly oval.<br>Inside: Yellowish albumen and golden yolk.<br>
+    </p>
+  </div>
+
+  <!-- Egg-terrogation PAGE 1 -->
+  <div id="interrogation" class="popup" role="dialog" aria-hidden="true">
+    <button class="close-btn" onclick="closePopup('interrogation')" aria-label="Close popup">✖</button>
+    <h2>🕵️ Interview Notes (Page 1)</h2>
+    <p>
+      Q1: "What do you know about eggs as food?" <br>
+      Eggs are a very common breakfast food, and they’re used in many dishes. They can serve as a batter, coating, binding agent, and much more! Eggs are as common as a food can get—almost everyone has at least a pack or two at home.<br><br>
+      Q2: "What are some dishes or foods you know that contain eggs?"<br>
+      The dishes and foods I know that contain eggs are: <br>
+        Omelettes, Tonkatsu, Banana Bread, Cake, Muffins.<br>
+      <br>
+      <br> NEAETOTPYNTYMEDNOVOCBBYTSTNCEDLNIESE
+    </p>
+    <button class="arrow-btn" onclick="nextInterrogation()" aria-label="Next page">Next</button>
+  </div>
+
+  <!-- Egg-terrogation PAGE 2 -->
+  <div id="interrogation2" class="popup" role="dialog" aria-hidden="true">
+    <button class="close-btn" onclick="closePopup('interrogation2')" aria-label="Close popup">✖</button>
+    <h2>🕵️ Interview Notes (Page 2)</h2>
+    <p>
+      Q3: "Why do you think eggs are considered important in cooking and nutrition?" <br>
+      Eggs are versatile and nutritious, making them essential in many recipes. They’re packed with protein, vitamins, and healthy fats that help keep the body strong and full of energy.<br><br>
+      Q4: "What do you think are the main parts of an egg?" <br>
+      The main parts are the shell, egg white, and yolk. The shell protects the inside, the egg white provides protein, and the yolk contains nutrients and fats.<br><br>
+      Q5: "How can we make sure eggs are clean and safe to eat?" <br>
+      We can check for cracks, wash them gently if needed, and always cook them properly to kill any bacteria.
+      <br>
+
+    </p>
+    <button class="arrow-btn" onclick="prevInterrogation()" aria-label="Previous page">Back</button>
+  </div>
+
+<!-- Shell-ustration Popup -->
+<div id="illustration" class="popup" role="dialog" aria-hidden="true">
+  <button class="close-btn" onclick="closePopup('illustration')" aria-label="Close popup">✖</button>
+  <h2>🎨 Sketch Pad</h2>
+  <p>Shell — protective layer.<br>Egg White — supports and cushions.<br>Yolk — the core of it all, the heart of the case.</p>
+
+  <!-- Drive video embed -->
+  <iframe
+    src="https://drive.google.com/file/d/1fBuoGetlHAJCawlm8f2gxec3bwzjamnG/preview"
+    width="640"
+    height="360"
+    allow="autoplay; encrypted-media"
+    frameborder="0"
+    allowfullscreen>
+  </iframe>
+</div>
+
+  <!-- Tip Popup -->
+  <div id="tipPopup" class="classic-popup" role="dialog" aria-hidden="true">
+    <button class="close-btn" onclick="closePopup('tipPopup')" aria-label="Close popup">✖</button>
+    <h2>💡 Tip</h2>
+    <p>Write down all the random lettered words you see—you’ll need the key to decode them (Transposition Cipher).</p>
+    <button onclick="openPopup('confirmPopup')">Get Key</button>
+  </div>
+
+  <!-- Confirmation Popup -->
+  <div id="confirmPopup" class="classic-popup" role="dialog" aria-hidden="true">
+    <button class="close-btn" onclick="closePopup('confirmPopup')" aria-label="Close popup">✖</button>
+    <h2>🗝️ Key Retrieval</h2>
+    <p>Do you want to get the key now? You’ll have to play a simple minigame for it!</p>
+  <button onclick="openPopup('minigamePopup')">Get Key</button>
+  </div>
+
+    <!-- Minigame JS -->
+<div id="minigamePopup" class="classic-popup">
+  <button class="close-btn" onclick="closePopup('minigamePopup')">✖</button>
+  <h2>🎮 Memory Minigame</h2>
+  <div class="mg-wrap">
+    <div class="card">
+      <div class="grid" id="minigameGrid"></div>
+      <button class="btn primary" id="startBtn">Start Game</button>
+      <div class="status" id="gameStatus">Click Start to play!</div>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Final Key Popup -->
+  <div id="finalKeyPopup" class="classic-popup" role="dialog" aria-hidden="true">
+    <h2>Key Unlocked</h2>
+    <p><img src="https://media.discordapp.net/attachments/1428784004852613190/1431103558979293376/8d1TClAAAABklEQVQDAP7xQ3GYi05xAAAAAElFTkSuQmCC.png?ex=68fc328d&is=68fae10d&hm=210504594bd6dfa941ed32207b426f2fc75946bd2daaec6d0ae398ebcf8d5dc1&=&format=webp&quality=lossless" width=50" style="vertical-align:middle"> Key : <strong>Yolk</strong></p>
+  </div>
+
+  <footer>Case File #001 — The Great Egg Crack Mystery <br>
+      REMINDER: Don't do the "Get Key" task if you don't wanna waste time! It's just a bonus </footer>
+      
+
+      
+  <!-- Link to separated JS file (must be in same folder) -->
+  <script src="page1.js"></script>
+</body>
+</html>
+

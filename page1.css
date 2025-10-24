@@ -1,0 +1,205 @@
+/* style.css */
+body {
+  margin: 0;
+  background: #f4e1b8 url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+  font-family: 'Special Elite', monospace;
+  color: #3a2d0f;
+  overflow-x: hidden;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 40px 20px 10px;
+  font-size: 1.8em;
+  letter-spacing: 1px;
+}
+.subheader {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 1em;
+}
+
+/* Case Board Layout */
+.board {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 10px 40px;
+}
+.folder {
+  background-color: #f8ebc2;
+  border: 2px solid #d6b24c;
+  border-radius: 12px;
+  width: 260px;
+  padding: 20px;
+  box-shadow: 3px 3px 0 #b5943c;
+  transition: transform 0.2s;
+}
+.folder:hover {
+  transform: scale(1.04);
+}
+.folder .tab {
+  background: #f1d170;
+  border-radius: 6px;
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 0.9em;
+  margin-bottom: 8px;
+}
+.folder h3 {
+  margin: 5px 0;
+  font-size: 1.3em;
+}
+.folder p {
+  font-size: 0.9em;
+  margin-bottom: 10px;
+}
+.open-btn {
+  background: #d6b24c;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: 'Special Elite', monospace;
+}
+.open-btn:hover {
+  background: #c59c3b;
+}
+
+/* Sticky Notes */
+.popup {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-2deg);
+  background: #fffad1;
+  border: 2px solid #e6d37a;
+  box-shadow: 4px 4px 8px rgba(0,0,0,0.3);
+  padding: 25px;
+  width: 320px;
+  z-index: 1000;
+  border-radius: 10px;
+  font-family: 'Caveat', cursive;
+  font-size: 1.1em;
+}
+.popup h2 { margin-top: 0; }
+.close-btn {
+  position: absolute;
+  top: 6px;
+  right: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Classic Popups (Tip/Minigame/Key) */
+.classic-popup {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #f8f0d9;
+  border: 2px solid #d2b48c;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  padding: 25px;
+  width: 400px;
+  font-size: 1em;
+  z-index: 2000;
+}
+.classic-popup button {
+  background: #d6b24c;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+.classic-popup button:hover { background: #c59c3b; }
+
+/* Navigation Buttons */
+.popup .arrow-btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 20px;
+  background: #f4a259; /* orangey hue */
+  border: 2px solid #c87941;
+  border-radius: 8px;
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  color: #3b2b14;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.popup .arrow-btn:hover {
+  background: #f7b97e;
+  transform: translateY(-2px);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+.disabled {
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.8em;
+  opacity: 0.7;
+}
+
+/* Minigame grid boxes */
+#minigameGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+  gap: 10px;
+  justify-content: center;
+  margin: 15px auto;
+}
+
+#minigameGrid .cell {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  background: #f1d170;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: rgba(0,0,0,0.06);
+  transition: all 0.2s ease;
+}
+
+#minigameGrid .cell.active {
+  background: #f4a259;
+  box-shadow: 0 6px 18px rgba(244,162,89,0.45);
+  color: #3a2d0f;
+  transform: translateY(-3px);
+}
+
+/* --- Shell-ustration video popup fix --- */
+#illustration {
+  width: auto;
+  max-width: 90vw;
+  max-height: 90vh;
+  overflow: hidden;
+  padding: 16px;
+  text-align: center;
+}
+
+#illustration iframe {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  border: 2px solid #d6b24c;
+  margin-top: 12px;
+}
